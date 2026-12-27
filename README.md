@@ -1,6 +1,6 @@
 # 星环守卫 · AI Waifu TD
 
-**[在线试玩](https://rechargeable-leonardo.github.io/AI-waifu-TD/)**　·　[电脑布防](./previews/pc.png)　·　[手机布防](./previews/mobile.png)　·　[暂停调度](./previews/paused.png)
+**[在线试玩](https://griffin-grid.gmbh/ai-waifu-td/)**　·　[GitHub Pages 备用入口](https://rechargeable-leonardo.github.io/AI-waifu-TD/)　·　[电脑布防](./previews/pc.png)　·　[手机布防](./previews/mobile.png)　·　[暂停调度](./previews/paused.png)
 
 一款支持电脑和手机的环形塔防 H5 原型。调度八组 AI 娘，指挥卫兵拦截飞弹，在五波敌潮中守住中央水晶。战况紧张时，可以暂停时间，给不同角色分配下一步任务，再让全队一起行动。
 
